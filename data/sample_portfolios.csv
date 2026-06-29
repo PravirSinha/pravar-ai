@@ -1,0 +1,89 @@
+investor_id,name,risk_profile,age,life_stage,portfolio_value_inr,fund_id,fund_name,current_value_inr,units,weight_pct
+INV001,Priya Mehta,Moderate,42,"Mid-career, two school-age children",1200000,MF019,HDFC Index Fund - Sensex Plan,447200,1375.794,37.27
+INV001,Priya Mehta,Moderate,42,"Mid-career, two school-age children",1200000,MF006,HDFC Flexi Cap Fund,439600,1379.86,36.63
+INV001,Priya Mehta,Moderate,42,"Mid-career, two school-age children",1200000,MF022,HDFC Corporate Bond Fund,156600,804.774,13.05
+INV001,Priya Mehta,Moderate,42,"Mid-career, two school-age children",1200000,MF026,Tata Gilt Securities Fund,156600,754.146,13.05
+INV002,Vikram Sharma,Aggressive,35,"Early-career, recently married",2999800,MF006,HDFC Flexi Cap Fund,747600,1993.929,24.92
+INV002,Vikram Sharma,Aggressive,35,"Early-career, recently married",2999800,MF011,Nippon India Small Cap Fund,376700,1335.112,12.56
+INV002,Vikram Sharma,Aggressive,35,"Early-career, recently married",2999800,MF009,HDFC Mid-Cap Opportunities Fund,376700,968.005,12.56
+INV002,Vikram Sharma,Aggressive,35,"Early-career, recently married",2999800,MF013,Motilal Oswal Large and Midcap Fund,234700,888.897,7.82
+INV002,Vikram Sharma,Aggressive,35,"Early-career, recently married",2999800,MF015,ICICI Prudential Large & Mid Cap Fund,234700,733.411,7.82
+INV002,Vikram Sharma,Aggressive,35,"Early-career, recently married",2999800,MF031,Nippon India Banking & Financial Services Fund,215000,7128.002,7.17
+INV002,Vikram Sharma,Aggressive,35,"Early-career, recently married",2999800,MF032,Tata Infrastructure Fund,215000,1949.667,7.17
+INV002,Vikram Sharma,Aggressive,35,"Early-career, recently married",2999800,MF016,Quant ELSS Tax Saver Fund,335500,2443.008,11.18
+INV002,Vikram Sharma,Aggressive,35,"Early-career, recently married",2999800,MF027,Aditya Birla Sun Life Liquid Fund,263900,5850.343,8.8
+INV003,Rajan Kapoor,Conservative,61,Near retirement,2199900,MF025,SBI Magnum Gilt Fund,1140700,4655.509,51.85
+INV003,Rajan Kapoor,Conservative,61,Near retirement,2199900,MF027,Aditya Birla Sun Life Liquid Fund,399000,3389.491,18.14
+INV003,Rajan Kapoor,Conservative,61,Near retirement,2199900,MF019,HDFC Index Fund - Sensex Plan,660200,3093.801,30.01
+INV004,Ananya Gupta,Moderate,38,"Mid-career, single",3000000,MF019,HDFC Index Fund - Sensex Plan,729700,6156.969,24.32
+INV004,Ananya Gupta,Moderate,38,"Mid-career, single",3000000,MF006,HDFC Flexi Cap Fund,728900,2836.165,24.3
+INV004,Ananya Gupta,Moderate,38,"Mid-career, single",3000000,MF014,Bandhan Large & Mid Cap Fund,356000,2834.253,11.87
+INV004,Ananya Gupta,Moderate,38,"Mid-career, single",3000000,MF026,Tata Gilt Securities Fund,746100,2792.104,24.87
+INV004,Ananya Gupta,Moderate,38,"Mid-career, single",3000000,MF016,Quant ELSS Tax Saver Fund,259900,641.662,8.66
+INV004,Ananya Gupta,Moderate,38,"Mid-career, single",3000000,MF021,Kotak Equity Hybrid Fund,179400,965.886,5.98
+INV005,Suresh Iyer,Aggressive,29,"Early-career, no dependents",2199900,MF008,HSBC Flexi Cap Fund,456100,1471.516,20.73
+INV005,Suresh Iyer,Aggressive,29,"Early-career, no dependents",2199900,MF009,HDFC Mid-Cap Opportunities Fund,617200,2506.223,28.06
+INV005,Suresh Iyer,Aggressive,29,"Early-career, no dependents",2199900,MF015,ICICI Prudential Large & Mid Cap Fund,407700,3200.08,18.53
+INV005,Suresh Iyer,Aggressive,29,"Early-career, no dependents",2199900,MF032,Tata Infrastructure Fund,396100,1356.399,18.01
+INV005,Suresh Iyer,Aggressive,29,"Early-career, no dependents",2199900,MF018,UTI Nifty 50 Index Fund,322800,5463.505,14.67
+INV006,Meera Nair,Conservative,58,"Pre-retirement, planning for daughter's wedding",6000000,MF025,SBI Magnum Gilt Fund,2876400,16481.581,47.94
+INV006,Meera Nair,Conservative,58,"Pre-retirement, planning for daughter's wedding",6000000,MF027,Aditya Birla Sun Life Liquid Fund,1237300,15259.94,20.62
+INV006,Meera Nair,Conservative,58,"Pre-retirement, planning for daughter's wedding",6000000,MF019,HDFC Index Fund - Sensex Plan,1886300,4391.443,31.44
+INV007,Arjun Malhotra,Aggressive,33,"Mid-career, building first home corpus",800100,MF008,HSBC Flexi Cap Fund,75200,232.316,9.39
+INV007,Arjun Malhotra,Aggressive,33,"Mid-career, building first home corpus",800100,MF005,Parag Parikh Flexi Cap Fund,75200,405.267,9.4
+INV007,Arjun Malhotra,Aggressive,33,"Mid-career, building first home corpus",800100,MF011,Nippon India Small Cap Fund,96000,314.195,12
+INV007,Arjun Malhotra,Aggressive,33,"Mid-career, building first home corpus",800100,MF009,HDFC Mid-Cap Opportunities Fund,96000,550.759,12
+INV007,Arjun Malhotra,Aggressive,33,"Mid-career, building first home corpus",800100,MF013,Motilal Oswal Large and Midcap Fund,161500,397.95,20.19
+INV007,Arjun Malhotra,Aggressive,33,"Mid-career, building first home corpus",800100,MF030,SBI Healthcare Opportunities Fund,105200,504.184,13.16
+INV007,Arjun Malhotra,Aggressive,33,"Mid-career, building first home corpus",800100,MF018,UTI Nifty 50 Index Fund,101000,848.18,12.62
+INV007,Arjun Malhotra,Aggressive,33,"Mid-career, building first home corpus",800100,MF016,Quant ELSS Tax Saver Fund,90000,2357.787,11.24
+INV008,Kavita Desai,Moderate,47,"Mid-career, funding children's higher education",800000,MF018,UTI Nifty 50 Index Fund,224300,747.785,28.04
+INV008,Kavita Desai,Moderate,47,"Mid-career, funding children's higher education",800000,MF005,Parag Parikh Flexi Cap Fund,174700,1053.102,21.84
+INV008,Kavita Desai,Moderate,47,"Mid-career, funding children's higher education",800000,MF022,HDFC Corporate Bond Fund,89800,470.44,11.23
+INV008,Kavita Desai,Moderate,47,"Mid-career, funding children's higher education",800000,MF023,Aditya Birla Sun Life Corporate Bond Fund,89800,230.204,11.23
+INV008,Kavita Desai,Moderate,47,"Mid-career, funding children's higher education",800000,MF016,Quant ELSS Tax Saver Fund,77800,2299.372,9.72
+INV008,Kavita Desai,Moderate,47,"Mid-career, funding children's higher education",800000,MF020,ICICI Prudential Equity & Debt Fund,90200,303.172,11.27
+INV008,Kavita Desai,Moderate,47,"Mid-career, funding children's higher education",800000,MF033,HDFC Gold Fund,53400,181.436,6.67
+INV009,Rohan Bhatia,Aggressive,31,"Early-career, tech professional",799900,MF007,Quant Flexi Cap Fund,97700,223.899,12.22
+INV009,Rohan Bhatia,Aggressive,31,"Early-career, tech professional",799900,MF005,Parag Parikh Flexi Cap Fund,97700,233.955,12.21
+INV009,Rohan Bhatia,Aggressive,31,"Early-career, tech professional",799900,MF012,Bandhan Small Cap Fund,239100,623.588,29.89
+INV009,Rohan Bhatia,Aggressive,31,"Early-career, tech professional",799900,MF014,Bandhan Large & Mid Cap Fund,163400,1964.488,20.43
+INV009,Rohan Bhatia,Aggressive,31,"Early-career, tech professional",799900,MF032,Tata Infrastructure Fund,202000,903.067,25.25
+INV010,Lakshmi Venkatesan,Conservative,65,"Retired, income-focused",2200000,MF022,HDFC Corporate Bond Fund,457300,1048.295,20.77
+INV010,Lakshmi Venkatesan,Conservative,65,"Retired, income-focused",2200000,MF023,Aditya Birla Sun Life Corporate Bond Fund,457300,1726.707,20.79
+INV010,Lakshmi Venkatesan,Conservative,65,"Retired, income-focused",2200000,MF028,HDFC Liquid Fund,433100,1742.395,19.69
+INV010,Lakshmi Venkatesan,Conservative,65,"Retired, income-focused",2200000,MF003,Nippon India Large Cap Fund,303100,893.812,13.78
+INV010,Lakshmi Venkatesan,Conservative,65,"Retired, income-focused",2200000,MF004,Axis Bluechip Fund,303100,8622.377,13.78
+INV010,Lakshmi Venkatesan,Conservative,65,"Retired, income-focused",2200000,MF020,ICICI Prudential Equity & Debt Fund,246100,921.591,11.19
+INV011,Nikhil Chawla,Moderate,40,"Mid-career, business owner",1499900,MF018,UTI Nifty 50 Index Fund,443600,4441.594,29.57
+INV011,Nikhil Chawla,Moderate,40,"Mid-career, business owner",1499900,MF005,Parag Parikh Flexi Cap Fund,446700,1373.936,29.78
+INV011,Nikhil Chawla,Moderate,40,"Mid-career, business owner",1499900,MF022,HDFC Corporate Bond Fund,221600,1926.591,14.78
+INV011,Nikhil Chawla,Moderate,40,"Mid-career, business owner",1499900,MF023,Aditya Birla Sun Life Corporate Bond Fund,221600,1203.394,14.78
+INV011,Nikhil Chawla,Moderate,40,"Mid-career, business owner",1499900,MF033,HDFC Gold Fund,166400,544.603,11.09
+INV012,Divya Reddy,Aggressive,27,"Early-career, no dependents",3000100,MF007,Quant Flexi Cap Fund,237500,3437.64,7.91
+INV012,Divya Reddy,Aggressive,27,"Early-career, no dependents",3000100,MF005,Parag Parikh Flexi Cap Fund,237500,3906.982,7.92
+INV012,Divya Reddy,Aggressive,27,"Early-career, no dependents",3000100,MF009,HDFC Mid-Cap Opportunities Fund,798500,13985.259,26.62
+INV012,Divya Reddy,Aggressive,27,"Early-career, no dependents",3000100,MF013,Motilal Oswal Large and Midcap Fund,295900,1167.634,9.86
+INV012,Divya Reddy,Aggressive,27,"Early-career, no dependents",3000100,MF014,Bandhan Large & Mid Cap Fund,295900,2279.078,9.86
+INV012,Divya Reddy,Aggressive,27,"Early-career, no dependents",3000100,MF031,Nippon India Banking & Financial Services Fund,404300,1464.191,13.48
+INV012,Divya Reddy,Aggressive,27,"Early-career, no dependents",3000100,MF018,UTI Nifty 50 Index Fund,425400,1305.912,14.18
+INV012,Divya Reddy,Aggressive,27,"Early-career, no dependents",3000100,MF027,Aditya Birla Sun Life Liquid Fund,305100,3063.782,10.17
+INV013,Sanjay Oberoi,Moderate,50,"Mid-career, two children in college",3000100,MF003,Nippon India Large Cap Fund,505900,1341.121,16.86
+INV013,Sanjay Oberoi,Moderate,50,"Mid-career, two children in college",3000100,MF001,ICICI Prudential Bluechip Fund,505900,1899.707,16.86
+INV013,Sanjay Oberoi,Moderate,50,"Mid-career, two children in college",3000100,MF007,Quant Flexi Cap Fund,363600,4837.598,12.12
+INV013,Sanjay Oberoi,Moderate,50,"Mid-career, two children in college",3000100,MF005,Parag Parikh Flexi Cap Fund,363600,5502.752,12.12
+INV013,Sanjay Oberoi,Moderate,50,"Mid-career, two children in college",3000100,MF023,Aditya Birla Sun Life Corporate Bond Fund,496100,3406.492,16.54
+INV013,Sanjay Oberoi,Moderate,50,"Mid-career, two children in college",3000100,MF025,SBI Magnum Gilt Fund,496100,1223.271,16.54
+INV013,Sanjay Oberoi,Moderate,50,"Mid-career, two children in college",3000100,MF016,Quant ELSS Tax Saver Fund,268900,746.335,8.96
+INV014,Ritu Saxena,Conservative,55,"Pre-retirement, risk-averse after 2020 credit event exposure",799900,MF023,Aditya Birla Sun Life Corporate Bond Fund,181300,435.008,22.67
+INV014,Ritu Saxena,Conservative,55,"Pre-retirement, risk-averse after 2020 credit event exposure",799900,MF026,Tata Gilt Securities Fund,181300,511.785,22.66
+INV014,Ritu Saxena,Conservative,55,"Pre-retirement, risk-averse after 2020 credit event exposure",799900,MF028,HDFC Liquid Fund,159000,831.791,19.88
+INV014,Ritu Saxena,Conservative,55,"Pre-retirement, risk-averse after 2020 credit event exposure",799900,MF002,Mirae Asset Large Cap Fund,230800,757.319,28.85
+INV014,Ritu Saxena,Conservative,55,"Pre-retirement, risk-averse after 2020 credit event exposure",799900,MF033,HDFC Gold Fund,47500,142.461,5.94
+INV015,Karan Bedi,Aggressive,36,"Mid-career, NRI returning to India",2200100,MF006,HDFC Flexi Cap Fund,241900,555.541,10.98
+INV015,Karan Bedi,Aggressive,36,"Mid-career, NRI returning to India",2200100,MF007,Quant Flexi Cap Fund,241900,1821.33,10.99
+INV015,Karan Bedi,Aggressive,36,"Mid-career, NRI returning to India",2200100,MF012,Bandhan Small Cap Fund,668500,2287.41,30.39
+INV015,Karan Bedi,Aggressive,36,"Mid-career, NRI returning to India",2200100,MF014,Bandhan Large & Mid Cap Fund,273800,1473.164,12.45
+INV015,Karan Bedi,Aggressive,36,"Mid-career, NRI returning to India",2200100,MF015,ICICI Prudential Large & Mid Cap Fund,273800,619.87,12.45
+INV015,Karan Bedi,Aggressive,36,"Mid-career, NRI returning to India",2200100,MF030,SBI Healthcare Opportunities Fund,307900,1251.957,14
+INV015,Karan Bedi,Aggressive,36,"Mid-career, NRI returning to India",2200100,MF017,Mirae Asset Tax Saver Fund,192300,454.326,8.74

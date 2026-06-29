@@ -1,0 +1,60 @@
+name: CD — Deploy to GCP Cloud Run
+
+on:
+  workflow_run:
+    workflows: ["CI — Eval Suite"]
+    types: [completed]
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    permissions:
+      contents: read
+      id-token: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ secrets.GCP_SERVICE_ACCOUNT }}
+
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - name: Configure Docker for Artifact Registry
+        run: gcloud auth configure-docker asia-south1-docker.pkg.dev
+
+      - name: Build and push image
+        run: |
+          docker build -t asia-south1-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/pravar-ai/pravar-api:${{ github.sha }} .
+          docker tag asia-south1-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/pravar-ai/pravar-api:${{ github.sha }} \
+            asia-south1-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/pravar-ai/pravar-api:latest
+          docker push asia-south1-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/pravar-ai/pravar-api:${{ github.sha }}
+          docker push asia-south1-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/pravar-ai/pravar-api:latest
+
+      - uses: google-github-actions/deploy-cloudrun@v2
+        id: deploy
+        with:
+          service: pravar-api
+          region: asia-south1
+          image: asia-south1-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/pravar-ai/pravar-api:${{ github.sha }}
+          flags: |
+            --port=8000
+            --memory=1Gi
+            --cpu=1
+            --min-instances=1
+            --max-instances=3
+            --allow-unauthenticated
+          env_vars: |
+            ANTHROPIC_API_KEY=${{ secrets.ANTHROPIC_API_KEY }}
+            LANGSMITH_API_KEY=${{ secrets.LANGSMITH_API_KEY }}
+            LANGSMITH_PROJECT=pravar-ai
+            LANGCHAIN_TRACING_V2=true
+            NEWS_API_KEY=${{ secrets.NEWS_API_KEY }}
+
+      - name: Output URL
+        run: |
+          echo "Service URL: ${{ steps.deploy.outputs.url }}" >> $GITHUB_STEP_SUMMARY
